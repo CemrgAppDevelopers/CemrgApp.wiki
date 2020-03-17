@@ -1,5 +1,3 @@
-Cardiac Electromechanics Research Group
-
 To build CemrgApp Version 1.0 from source code:
 
 1) Clone the repository from: https://github.com/CemrgAppDevelopers/CemrgApp.git
