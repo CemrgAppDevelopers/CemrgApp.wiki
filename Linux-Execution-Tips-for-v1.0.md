@@ -1,7 +1,3 @@
-Cardiac Electromechanics Research Group
-
-Execution
----------
 To run CemrgApp Version 1.0 distribution package on Linux:
 
 1) You may need to install QT5.4.2 on a custom folder on your machine.
