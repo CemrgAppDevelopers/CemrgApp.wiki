@@ -7,8 +7,8 @@ To build CemrgApp Version 1.0 from source code:
 5) Run CMake Configure
 6) Point MITK_DIR to a previously built MITK 2016.03.0 directory, for example:<br>
 ~/MITK/MITK-build
-7) Point Qt5_DIR to a previously installed Qt 5.4 directory, for example:<br>
-~/Qt/5.4/gcc_64/lib/cmake/Qt5
+7) Point Qt5_DIR to a previously installed Qt 5.4.2 directory, for example:<br>
+~/Qt/5.4.2/gcc_64/lib/cmake/Qt5
 8) Run CMake Generate
 9) Open a terminal, cd into the build directory and run make, for example:<br>
 cd CemrgApp-build; make -j8
