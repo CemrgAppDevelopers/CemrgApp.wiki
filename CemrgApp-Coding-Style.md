@@ -82,3 +82,4 @@ void AnExampleWithGUI::ExampleFunction(int paramName) {
     vtkSmartPointer<vtkPolyData> sensibleParamName;
 }
 ```
+**Reference:** Based on Monash University programming style guidelines.
