@@ -43,7 +43,7 @@ Comments improve program readability. As with naming conventions, it is importan
 * Use **single blank line** between methods.
 * Use **braces** for if/else/loop branches, even when there is a single statement.
 * Use **4 spaces** or **4 spaced tabs** for indentation showing block structure.
-* Use **doc comments** for class.
+* Use **doc comments** for class explanation.
 * Use internal **comments** where necessary to clarify intent of code.
 
 # A Correctly Styled Example
