@@ -8,8 +8,8 @@ CemrgApp expects our beloved contributors to adhere to the following style when 
 
 When naming variables, functions, classes, and files, it is important to follow a naming convention, and use correct English spelling. This assists with search, find, and replace operations. Naming conventions are used to improve visual appearance and reduce the effort needed to read and understand the code. The following points are a good guide:
 
-* Avoid abbreviation where possible.
-* All naming should be descriptive where appropriate.
+* Avoid abbreviation, where possible.
+* All naming should be descriptive, where appropriate.
 * Spaces cannot be used. Use camel case for variables starting with lowercase e.g. totalHeight.
 * Constants are defined as all uppercase using underscores to separate words e.g. MAX_HEIGHT.
 
@@ -40,7 +40,7 @@ Comments improve program readability. As with naming conventions, it is importan
 * Use **camelCase** style for identifiers, parameter names.
 * Use opening **braces on the same line** as the corresponding statement.
 * Use **single space** between most reserved words, identifiers and symbols.
-* Use **single blank lines** between methods.
+* Use **single blank line** between methods.
 * Use **braces** for if/else/loop branches, even when there is a single statement.
 * Use **4 spaces** or **4 spaced tabs** for indentation showing block structure.
 * Use **doc comments** for class.
