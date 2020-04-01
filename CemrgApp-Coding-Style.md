@@ -86,8 +86,8 @@ void AnExampleWithGUI::ExampleFunction(int paramName) {
 
 # A Poorly Styled Example
 ```
-void AClass::Function1(int variable)
-{if(paramName==0){std::cout<<"We don't love CemrgApp!"<<std::endl;}
+void AClass::Function1(int abc)
+{if(abc==0){std::cout<<"We don't love CemrgApp!"<<std::endl;}
   vtkSmartPointer<vtkPolyData> var2;
 }
 ```
