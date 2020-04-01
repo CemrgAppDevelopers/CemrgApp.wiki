@@ -50,6 +50,7 @@ Comments improve program readability. As with naming conventions, it is importan
 ```
 /**
  * Explanation of class usage.
+ * This is a doc comment for the explanation of the class.
  * 
  * @author Your Name
  */
