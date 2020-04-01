@@ -84,7 +84,7 @@ void AnExampleWithGUI::ExampleFunction(int paramName) {
 }
 ```
 
-# A Very Bad Example
+# A Poorly Styled Example
 ```
 void AClass::Function1(int variable)
 {if(paramName==0){std::cout<<"We don't love CemrgApp!"<<std::endl;}
