@@ -17,17 +17,15 @@ Configuring Docker
 ------------------
 Before running CemrgApp for the first time, run the following two commands in the terminal:
 
-`docker pull biomedia/mirtk:v1.1.0`
+`docker pull biomedia/mirtk:v1.1.0`<br>
 `docker pull orodrazeghi/cemrgnet`
+
+Both commands will ensure the machine has access to all the necessary external software to run the CemrgApp specialised modules. The first command gets the Docker container for all the MIRTK libraries we employ, while the second command gets the Docker container for our in-house automatic segmentation machine learning model.
 
 The time downloading varies with the internet connection. In general, it should not take more than 10 minutes from start to finish. Such process looks as shown below:
 
+[[/Images/CemrgAppDocker.gif]]
 
+The terminal in macOS is in the Applications folder under Utilities, conversely, you can use Spotlight and type "Terminal" to find it quicker.
 
-Open terminal from spotify
-
-Both commands will ensure the machine contains all the necessary external software to run all the CemrgApp modules. The Terminal App in macOS is in the Applications folder under Utilities, conversely, you can use Spotlight and type "Terminal" to find it quicker.
-
-Open terminal from spotify
-
-The first command gets the Docker container for all the MIRTK libraries we employ, while the second command gets the Docker container for our in-house automatic segmentation machine learning model:
+[[/Images/CemrgAppTerminal.gif]]
