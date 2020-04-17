@@ -10,3 +10,8 @@ wget http://archive.ubuntu.com/ubuntu/pool/universe/g/gstreamer0.10/libgstreamer
 sudo dpkg -i libgstreamer*.deb
 
 Previously downloaded packages can be found under Misc folder.
+
+***
+To run CemrgApp Version 2.0 distribution package on Linux:
+
+1) Run CemrgApp.sh from terminal to launch the application.
