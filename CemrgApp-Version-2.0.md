@@ -1,13 +1,10 @@
-Cardiac Electromechanics Research Group App Version 2.0
--------------------------------------------------------
-CemrgApp is an MITK based interactive medical imaging application with image processing and computer vision toolkits for cardiovascular research.
-
-License
--------
-Copyright (c) Cardiac Electromechanics Research Group. All rights reserved.
-CemrgApp is available as free open-source software under a 3-clause BSD license.
-This software is distributed WITHOUT ANY WARRANTY or SUPPORT.
-This software SHOULD NOT be used for diagnosis or treatment of patients.
+Available Workflows
+-------------------
+- Motion Quantification
+- Anatomical Measurements
+- Scar Quantification
+- Morphological Measurements
+- Electrophysiology Simulations
 
 Supported Platforms
 -------------------
