@@ -20,7 +20,7 @@ Requirements
 
 Prerequisites
 -------------
-To run all of CemrgApp v2.0 specialised modules, such as the machine learning pipeline for scar quantification, Docker is required to be installed on the user's computer. We also use Docker to expand and collaborate with other centres' software. A more detailed explanation for downloading and configuring Docker can be found in this wiki, under Prerequisites.
+To run all of CemrgApp v2.0 specialised modules, such as the machine learning pipeline for scar quantification, Docker is required to be installed on the user's computer. We also use Docker to expand and collaborate with other centres' software. A more detailed explanation for downloading and configuring Docker can be found in this wiki, under [Prerequisites](Prerequisites).
 
 Known Issues
 ------------
