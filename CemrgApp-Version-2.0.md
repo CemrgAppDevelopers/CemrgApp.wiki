@@ -20,8 +20,3 @@ Requirements
 - CMake 3.16 or newer
 - Qt 5.12.0
 - MITK 2018.04.2
-
-Contacts
---------
-- http://www.cemrgapp.com/
-- app@cemrg.com
