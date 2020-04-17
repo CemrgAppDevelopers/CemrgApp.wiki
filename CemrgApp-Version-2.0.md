@@ -21,3 +21,7 @@ Requirements
 Prerequisites
 -------------
 To run all of CemrgApp v2.0 specialised modules, such as the machine learning pipeline for scar quantification, Docker is required to be installed on the user's computer. We also use Docker to expand and collaborate with other centres' software. A more detailed explanation for downloading and configuring Docker can be found in this wiki, under Prerequisites.
+
+Known Issues
+------------
+Please note that a bug in MITK v2018.04.2 prevents the DICOM reader to work correctly. This should be addressed in an upcoming release of MITK, but unfortunately at this moment macOS executable binaries struggle with some DICOM datasets.
