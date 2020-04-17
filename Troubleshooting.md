@@ -4,11 +4,11 @@ Finding the Log
 ---------------
 The log is under Window > Show View > Logging.
 
-[[CemrgAppLog1.png]]
+[[Images/CemrgAppLog1.png]]
 
 The log can be copied into the clipboard and easily shared. This is the best way to troubleshoot any problems with the app.
 
-[[CemrgAppLog2.png]]
+[[Images/CemrgAppLog2.png]]
 
 Repository Issues
 -----------------
