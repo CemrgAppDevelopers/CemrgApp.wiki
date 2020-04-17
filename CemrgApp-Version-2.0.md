@@ -24,4 +24,4 @@ To run all of CemrgApp v2.0 specialised modules, such as the machine learning pi
 
 Known Issues
 ------------
-Please note that a bug in MITK v2018.04.2 prevents the DICOM reader to work correctly. This should be addressed in an upcoming release of MITK, but unfortunately at this moment macOS executable binaries struggle with some DICOM datasets.
+Please note that [a bug in MITK v2018.04.2](https://phabricator.mitk.org/T26451) prevents the DICOM reader to work correctly. This should be addressed in an upcoming release of MITK, but unfortunately at this moment macOS executable binaries struggle with some DICOM datasets.
