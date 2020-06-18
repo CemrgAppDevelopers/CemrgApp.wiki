@@ -16,4 +16,4 @@ Versions of CemrgApp are organised in separate folders in the repository.
 Contacts
 --------
 - http://www.cemrgapp.com/
-- app@cemrg.com
+- info@cemrgapp.com
