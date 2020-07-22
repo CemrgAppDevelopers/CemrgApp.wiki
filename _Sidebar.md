@@ -1,0 +1,14 @@
+## Table of contents
+
++ [Home page](https://github.com/CemrgAppDevelopers/CemrgApp/wiki)
++ For developers
+	- [Coding style and good practices](https://github.com/CemrgAppDevelopers/CemrgApp/wiki/CemrgApp-Coding-Style)
+	- [Prerequisites for v2.0](https://github.com/CemrgAppDevelopers/CemrgApp/wiki/Prerequisites-for-v2.0)
+	- [Compilation tips](https://github.com/CemrgAppDevelopers/CemrgApp/wiki/Compilation-Tips)
++ For users
+	- [Linux execution tips](https://github.com/CemrgAppDevelopers/CemrgApp/wiki/Linux-Execution-Tips)
+	- [macOS execution tips](https://github.com/CemrgAppDevelopers/CemrgApp/wiki/macOS-Execution-Tips)
++ [Troubleshooting](https://github.com/CemrgAppDevelopers/CemrgApp/wiki/Troubleshooting)
++ About 
+	- [Version 1.0](https://github.com/CemrgAppDevelopers/CemrgApp/wiki/CemrgApp-Version-1.0)
+	- [Version 2.0](https://github.com/CemrgAppDevelopers/CemrgApp/wiki/CemrgApp-Version-2.0)
