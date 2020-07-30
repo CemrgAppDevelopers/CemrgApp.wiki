@@ -12,7 +12,7 @@ Before creating bug reports, please check [this list](#before-submitting-a-bug-r
 
 ### How Do I Submit A (Good) Bug Report?
 
-Bugs are tracked as [GitHub issues](https://guides.github.com/features/issues/). After you've determined [which repository](#atom-and-packages) your bug is related to, create an issue on that repository and provide the following information by filling in [this template](https://github.com/CemrgAppDevelopers/CemrgApp/.github/ISSUE_TEMPLATE.md).
+Bugs are tracked as [GitHub issues](https://guides.github.com/features/issues/). Create an issue and provide the following information by filling in [this template](https://github.com/CemrgAppDevelopers/CemrgApp/wiki/ISSUE_TEMPLATE.md).
 
 Explain the problem and include additional details to help maintainers reproduce the problem:
 
