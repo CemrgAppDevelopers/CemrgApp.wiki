@@ -8,7 +8,7 @@ Before creating bug reports, please check [this list](#before-submitting-a-bug-r
 
 * **Check the [wiki](https://github.com/CemrgAppDevelopers/CemrgApp/wiki)** for coding guides and troubleshooting for both users and developers.
 * **Perform a [cursory search](https://github.com/search?q=+is%3Aissue+user%3ACemrgAppDevelopers)** to see if the problem has already been reported. If it has **and the issue is still open**, add a comment to the existing issue instead of opening a new one.
-* If possible, **provide the [CemrgApp log file](https://github.com/CemrgAppDevelopers/CemrgApp/wiki/
+* If possible, **provide the [CemrgApp log file](https://github.com/CemrgAppDevelopers/CemrgApp/wiki/)
 
 ### How Do I Submit A (Good) Bug Report?
 
