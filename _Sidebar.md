@@ -9,6 +9,7 @@
 	- [Linux execution tips](https://github.com/CemrgAppDevelopers/CemrgApp/wiki/Linux-Execution-Tips)
 	- [macOS execution tips](https://github.com/CemrgAppDevelopers/CemrgApp/wiki/macOS-Execution-Tips)
 	- [Troubleshooting](https://github.com/CemrgAppDevelopers/CemrgApp/wiki/Troubleshooting)
++ For anyone
 	- [Reporting bugs](https://github.com/CemrgAppDevelopers/CemrgApp/wiki/Reporting-bugs)
 + About 
 	- [Version 1.0](https://github.com/CemrgAppDevelopers/CemrgApp/wiki/CemrgApp-Version-1.0)
