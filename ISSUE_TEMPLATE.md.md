@@ -11,27 +11,27 @@ Put an X between the brackets on the following lines if you have done all of the
 
 ### Description
 
-<!-- Description of the issue -->
+ Description of the issue
 
 ### Steps to Reproduce
 
-1. <!-- First Step -->
-2. <!-- Second Step -->
-3. <!-- and so on… -->
+1. First Step
+2. Second Step 
+3. and so on… 
 
 **Expected behaviour:**
 
-<!-- What you expect to happen -->
+ What you expect to happen 
 
 **Actual behavior:**
 
-<!-- What actually happens -->
+What actually happens
 
 **Reproduces how often:**
 
-<!-- What percentage of the time does it reproduce? -->
+What percentage of the time does it reproduce? 
 
 ### Additional Information
 
-<!-- Any additional information, configuration or data that might be necessary to reproduce the issue. -->
+Any additional information, configuration or data that might be necessary to reproduce the issue. 
 ´´´
