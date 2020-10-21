@@ -1,4 +1,10 @@
-Copy the code below and fill in the template with the issue you need. 
+First, do the following: 
+
+* Check the wiki board for common solutions: <https://github.com/CemrgAppDevelopers/CemrgApp/wiki>
+* Check that your issue isn't already filed: <https://github.com/search?q=+is%3Aissue+user%3ACemrgAppDevelopers>
+* Are you providing the log? <https://github.com/CemrgAppDevelopers/CemrgApp/wiki/Troubleshooting>
+
+Now, copy the code below and fill in the template with the issue you need. 
 
 ```
 ### Prerequisites
