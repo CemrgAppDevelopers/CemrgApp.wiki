@@ -15,7 +15,7 @@ Supported Platforms
 Requirements
 ------------
 - CMake 3.16 or newer
-- Qt 5.12.0
+- Qt 5.11.1
 - MITK 2018.04.2
 
 Prerequisites
@@ -24,4 +24,4 @@ To run all of CemrgApp v2.0 specialised modules, such as the machine learning pi
 
 Known Issues
 ------------
-Please note that [a bug in MITK v2018.04.2](https://phabricator.mitk.org/T26451) prevents the DICOM reader from working correctly. This should be addressed in an upcoming release of MITK, but unfortunately at this moment CemrgApp executable binaries for macOS struggle with some DICOM datasets. If you find yourself with this problem, CemrgApp still functions normally and can read NIfTI (.nii) files with ease. Our suggestion would be for you to convert your DICOMs into NIFTIs externally and then use them directly in CemrgApp. A good python based alternative for this is [dicom2nitfi](https://pypi.org/project/dicom2nifti), available through pip and conda installations.
+Please note that [a bug in MITK v2018.04.2](https://phabricator.mitk.org/T26451) prevents the DICOM reader from working correctly. This should be addressed in an upcoming release of MITK, but unfortunately at this moment CemrgApp executable binaries for macOS struggle with some DICOM datasets. If you find yourself with this problem, CemrgApp still functions normally and can read NIfTI (.nii) files with ease. Our suggestion would be for you to convert your DICOMs into NIFTIs externally and then use them directly in CemrgApp. A good python based alternative for this is [dicom2nitfi](https://pypi.org/project/dicom2nifti), available through CemrgApp, pip, and conda installations.
