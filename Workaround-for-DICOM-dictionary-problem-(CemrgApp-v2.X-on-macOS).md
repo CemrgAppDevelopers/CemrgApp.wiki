@@ -7,7 +7,7 @@ This page presents another workaround for this problem.
 
 # Table of Contents
 + [Set up steps: DO ONCE!](#set-up-steps-do-once)
-+ [Run CemrgApp: DO EVERY TIME!](#run-cermgapp-do-every-time) 
++ [Run CemrgApp: DO EVERY TIME!](#run-cemrgapp-do-every-time) 
 
 # Set up steps: DO ONCE!
 
