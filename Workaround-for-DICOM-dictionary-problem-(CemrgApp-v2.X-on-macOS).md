@@ -46,12 +46,13 @@ wget https://raw.githubusercontent.com/InsightSoftwareConsortium/DCMTK/master/dc
 
 # Run CemrgApp: DO EVERY TIME!
 
+> **Note:** The Terminal window should remain open the entire time, if you close it you will have to start from this section.
+
 The following steps you will need to do every time you want to use the native DICOM reader in CemrgApp. Open a Terminal and navigate to the 
 folder where the `dicom.dic` is stored:
 ```shell
 cd ~/Documents/CemrgAppDICOM
 ```
-The Terminal window should remain open the entire time, if you close it you will have to start from this section. 
 
 ## 1. Set the `dicom.dic` to be recognised by CemrgApp
 Paste the following command on your Terminal:
