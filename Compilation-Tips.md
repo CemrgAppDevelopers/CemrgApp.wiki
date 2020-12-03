@@ -19,3 +19,10 @@ We recommend building a complete version of MITK by setting MITK_BUILD_CONFIGURA
 - Dicom
 - Pointset Interaction
 - Segmentation
+
+## macOS compilation tips and troubleshooting
+
++ **libm not found.** Get `openlibm` from homebrew.
+```
+brew install openlibm
+```
