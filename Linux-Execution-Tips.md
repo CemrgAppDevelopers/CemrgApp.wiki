@@ -1,4 +1,4 @@
-To run CemrgApp Version 1.0 distribution package on Linux:
+To run **CemrgApp Version 1.0** distribution package on Linux:
 
 1) You may need to install QT5.4.2 on a custom folder on your machine.
 2) Modify CemrgApp.sh file and change the following line to where you have the installed QT5.4.2:<br>
@@ -12,6 +12,8 @@ sudo dpkg -i libgstreamer*.deb
 Previously downloaded packages can be found under Misc folder.
 
 ***
-To run CemrgApp Version 2.0 distribution package on Linux:
+To run **CemrgApp Version 2.0** and above distribution package on Linux:
 
-1) Run CemrgApp.sh from terminal to launch the application.
+1) Make sure you have installed `libtbb-dev` to run the MIRTK libraries (in Ubuntu `sudo apt install libtbb-dev`)
+
+2) Run CemrgApp.sh from terminal to launch the application.
