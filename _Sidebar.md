@@ -3,7 +3,7 @@
 + [Home page](https://github.com/CemrgAppDevelopers/CemrgApp/wiki)
 + For developers
 	- [Coding style and good practices](https://github.com/CemrgAppDevelopers/CemrgApp/wiki/CemrgApp-Coding-Style)
-	- [Configure Docker with CemrgApp](https://github.com/CemrgAppDevelopers/CemrgApp/wiki/Prerequisites-for-v2.0)
+	- [Configure Docker with CemrgApp](https://github.com/CemrgAppDevelopers/CemrgApp/wiki/Configure-Docker-with-CemrgApp)
 	- [Compilation tips](https://github.com/CemrgAppDevelopers/CemrgApp/wiki/Compilation-Tips)
 + For users
 	- [Linux execution tips](https://github.com/CemrgAppDevelopers/CemrgApp/wiki/Linux-Execution-Tips)
