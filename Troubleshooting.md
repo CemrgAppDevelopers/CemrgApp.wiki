@@ -1,6 +1,7 @@
 Contents: 
 1. Finding the Log
-2. CemrgApp crashes on start 
+2. CemrgApp crashes on start
+3. For bigger problems (logging an issue)
 
 CemrgApp crashes on start 
 -------------------------
@@ -35,7 +36,7 @@ The log can be copied into the clipboard and easily shared. This is the best way
 
 [[Images/CemrgAppLog2.png]]
 
-Repository Issues
------------------
+For bigger problems (logging an issue)
+--------------------------------------
 Issues section of the repository can be used to track todos, bugs, feature requests, and more. As issues are created, they’ll appear here in a searchable and filterable list. To get started, you should create an [issue](https://github.com/CemrgAppDevelopers/CemrgApp/issues/new/choose).
 
