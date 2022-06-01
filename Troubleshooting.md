@@ -1,7 +1,8 @@
 Contents: 
+
+1. CemrgApp crashes on start
 1. Finding the Log
-2. CemrgApp crashes on start
-3. For bigger problems (logging an issue)
+1. For bigger problems (logging an issue)
 
 CemrgApp crashes on start 
 -------------------------
