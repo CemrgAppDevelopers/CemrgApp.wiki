@@ -15,9 +15,7 @@ and macOS.
 **CMake > 3.22:** Download an appropriate version from 
 [this website](https://cmake.org/download/). 
 
-**Qt:** You need  
-[version](http://download.qt.io/official_releases/qt/5.12/5.12.2/) 
-`5.12.2`, 
+**Qt:** You need [version](http://download.qt.io/official_releases/qt/5.12/5.12.2/) `5.12.2`.
 
 For linux you can try 
 ```bash
