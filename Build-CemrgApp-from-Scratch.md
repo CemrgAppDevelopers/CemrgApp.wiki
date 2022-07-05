@@ -128,7 +128,7 @@ ccmake -DCMAKE_PREFIX_PATH=$QT/5.12.2/clang_64 $MITK_SOURCE
 ### Setting CMake variables
 
 Press <kbd>C</kbd> to configure, then <kbd>E</kbd> when indicated. 
-Press <kbd>T<kbd> to toggle `ON` the advanced configuration variables.
+Press <kbd>T</kbd> to toggle `ON` the advanced configuration variables.
 Modify the following: 
 
 | Variable | Value | Operating system |
