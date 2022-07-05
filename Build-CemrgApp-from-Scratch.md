@@ -6,7 +6,15 @@ in the [corresponging wiki](https://github.com/CemrgAppDevelopers/CemrgApp/wiki/
 which teaches you to fork CemrgApp to your account and guide you to 
 branch off from `development`.
 
+##### Table of Contents  
++ [Preliminaries](#preliminaries) 
++ [Clone the sources for MTIK and CemrgApp](#cloning) 
++ [Configuration and Building](#configuration)
+
+<a name="preliminaries"/>
+
 ## Preliminaries 
+
 In all cases, Git, CMake, and Git are required. 
 Installation changes depending on the operating system. 
 Below brief instructions for ubuntu (and maybe other debian distros) 
@@ -54,7 +62,10 @@ brew install gmp
 # brew link gmp # use this if it does not work
 ```
 
-## Clone the correct MITK branch 
+<a name="cloning"/>
+
+## Clone the source code for MITK and CemrgApp 
+
 [MITK](www.mitk.org) is a tool for image analysis and processing. 
 We build CemrgApp as an _extension_ of MITK, keeping only the core 
 modules and user interface bases, dispensing with everything else. 
@@ -103,6 +114,8 @@ by setting the line:
 ```cmake
 -DBUILD_TESTING:BOOL=OFF
 ```
+
+<a name="configuration"/>
 
 ## CMake configuration and build
 
