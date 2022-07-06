@@ -145,6 +145,7 @@ Modify the following:
 | Variable | Value | Operating system |
 | -------- | -------- | -------- |  
 | `BUILD_TESTING` | `OFF` | all |
+| `CMAKE_BUILD_TYPE` | `Release` | all |
 | `MITK_EXTENSION_DIRS` | `/path/to/source_folders/cemrgapp` | all | 
 | `MITK_BUILD_ALL_PLUGINS` | `ON` | all |
 | `CMAKE_CXX_FLAGS` | `-isysroot /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk` | macOS |
