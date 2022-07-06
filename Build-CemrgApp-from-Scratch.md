@@ -23,11 +23,11 @@ and macOS.
 **CMake > 3.22:** Download an appropriate version from 
 [this website](https://cmake.org/download/). 
 
-**Qt:** You need [version](http://download.qt.io/official_releases/qt/5.12/5.12.2/) `5.12.2`.
+**Qt:** You need [version](http://download.qt.io/official_releases/qt/5.12/5.12.10/) `5.12.10`.
 
 For linux you can try 
 ```bash
-wget http://download.qt.io/official_releases/qt/5.12/5.12.2/qt-opensource-linux-x64-5.12.2.run
+wget http://download.qt.io/official_releases/qt/5.12/5.12.10/qt-opensource-linux-x64-5.12.10.run
 ```
 
 #### Linux (Ubuntu 18.04 and greater)
@@ -129,12 +129,12 @@ Move into the build directory, `cd $CEMRG_BUILD`, then do one of the following:
 
 **Linux**
 ```bash
-ccmake -DCMAKE_PREFIX_PATH=$QT/5.12.2/gcc_64 $MITK_SOURCE
+ccmake -DCMAKE_PREFIX_PATH=$QT/5.12.10/gcc_64 $MITK_SOURCE
 ```
 
 **macOS**
 ```bash
-ccmake -DCMAKE_PREFIX_PATH=$QT/5.12.2/clang_64 $MITK_SOURCE
+ccmake -DCMAKE_PREFIX_PATH=$QT/5.12.10/clang_64 $MITK_SOURCE
 ```
 ### Setting CMake variables
 
@@ -168,7 +168,7 @@ make -j4
 
 ## Appendix. CMake configuration in Windows
 In the CMake UI, add a new variable by pressing the _plus_ button (+) 
-and setting the `CMAKE_PREFIX_PATH` to `$QT/5.12.2/msvc_16`. 
+and setting the `CMAKE_PREFIX_PATH` to `$QT/5.12.10/msvc_17`. 
 
 
 
