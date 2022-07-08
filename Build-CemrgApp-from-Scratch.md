@@ -40,12 +40,16 @@ You also need other libraries:
 ```bash
 sudo apt install mesa-common-dev -y 
 sudo apt install libglu1-mesa-dev -y 
-sudo apt install libtbb  -y # install libtbb2 if ubuntu version > 22.04
+sudo apt install libtbb  -y 
 
 sudo apt install libfontconfig1 -y 
 sudo apt install libxt-dev -y 
 sudo apt install libtiff5-dev -y 
 sudo apt install doxygen -y 
+
+# install the following if you're building on Ubuntu 22.04 
+# sudo apt install libtbb2 
+# sudo apt install libqt5widgets5 
 ```
 
 #### macOS (intel chips)
