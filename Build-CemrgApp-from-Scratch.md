@@ -91,6 +91,9 @@ cd /path/to/source_folders
 git clone --branch v2018.04.2 https://phabricator.mitk.org/source/mitk.git mitk
 ```
 
+> We are currently upgrading building CemrgApp on top of MITK v2021.10, the 
+> instructions would not change, only the branch flag in the previous command.
+
 Next, clone CemrgApp
 ```bash
 cd /path/to/source_folders
