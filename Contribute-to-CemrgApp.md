@@ -1,6 +1,6 @@
 Two possibilities, contributing a **plugin** or contributing a **module**. 
 
-## 2 Collaborating for the app
+## Collaborating for the app
 
 + Fork the repository
 + Clone from your forked repository
@@ -8,7 +8,7 @@ Two possibilities, contributing a **plugin** or contributing a **module**.
 + Create a new branch for you to work on
 + Build (follow instructions **Build the App**)
 
-### 2.1 Contributing a plugin
+### Contributing a plugin
 Creating a plugin is simple. Assuming that, 
 ```bash=
 $CEMRG_SOURCE = /path/to/clone/of/cemrgapp
@@ -50,4 +50,4 @@ These steps will help you add your plugin to CemrgApp as a perspective.
 - Add it to `plugin.xml`, and
 - Add it to `files.cmake`
 
-### 2.2 Contributing a module
+### Contributing a module
