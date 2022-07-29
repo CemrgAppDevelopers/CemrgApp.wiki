@@ -170,7 +170,10 @@ cd $CEMRG_BUILD
 make -j4
 ```
 
-> Be patient! The build takes a long time, especially the first time.
+**Be patient!** The build takes a long time, especially the first time.
+
+
+> If you run into problems, consider checking the [**Known Issues**](https://github.com/CemrgAppDevelopers/CemrgApp/wiki/Known-Building-Issues) page. 
 
 
 ## Appendix. CMake configuration in Windows
