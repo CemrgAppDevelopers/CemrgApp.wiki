@@ -23,11 +23,11 @@ and macOS.
 **CMake > 3.22:** Download an appropriate version from 
 [this website](https://cmake.org/download/). 
 
-**Qt:** You need [version](http://download.qt.io/official_releases/qt/5.12/5.12.10/) `5.12.10`.
+**Qt:** You need [version](https://download.qt.io/archive/qt/5.12/5.12.10/) `5.12.10`.
 
 For linux you can try 
 ```bash
-wget http://download.qt.io/official_releases/qt/5.12/5.12.10/qt-opensource-linux-x64-5.12.10.run
+wget https://download.qt.io/archive/qt/5.12/5.12.10/qt-opensource-linux-x64-5.12.10.run
 ```
 
 #### Linux (Ubuntu 18.04 and greater)
