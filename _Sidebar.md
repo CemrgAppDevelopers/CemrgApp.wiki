@@ -2,17 +2,17 @@
 
 + [Home page](https://github.com/CemrgAppDevelopers/CemrgApp/wiki)
 + For developers
-	- [Coding style and good practices](https://github.com/CemrgAppDevelopers/CemrgApp/wiki/CemrgApp-Coding-Style)
-	- [Configure Docker with CemrgApp](https://github.com/CemrgAppDevelopers/CemrgApp/wiki/Configure-Docker-with-CemrgApp)
-    - [Build CemrgApp](https://github.com/CemrgAppDevelopers/CemrgApp/wiki/Build-CemrgApp-from-Scratch)
-	- [Compilation tips](https://github.com/CemrgAppDevelopers/CemrgApp/wiki/Compilation-Tips)
+  - [Coding style and good practices](https://github.com/CemrgAppDevelopers/CemrgApp/wiki/CemrgApp-Coding-Style)
+  - [Configure Docker with CemrgApp](https://github.com/CemrgAppDevelopers/CemrgApp/wiki/Configure-Docker-with-CemrgApp)
+  - [Build CemrgApp](https://github.com/CemrgAppDevelopers/CemrgApp/wiki/Build-CemrgApp-from-Scratch)
+    - [Compilation tips](https://github.com/CemrgAppDevelopers/CemrgApp/wiki/Compilation-Tips)
 + For users
-	- [Linux execution tips](https://github.com/CemrgAppDevelopers/CemrgApp/wiki/Linux-Execution-Tips)
-	- [macOS tips](https://github.com/CemrgAppDevelopers/CemrgApp/wiki/macOS-Execution-and-Security-Tips)
-	- [Troubleshooting](https://github.com/CemrgAppDevelopers/CemrgApp/wiki/Troubleshooting)
+  - [Linux execution tips](https://github.com/CemrgAppDevelopers/CemrgApp/wiki/Linux-Execution-Tips)
+  - [macOS tips](https://github.com/CemrgAppDevelopers/CemrgApp/wiki/macOS-Execution-and-Security-Tips)
+  - [Troubleshooting](https://github.com/CemrgAppDevelopers/CemrgApp/wiki/Troubleshooting)
 + For anyone
-	- [Reporting bugs](https://github.com/CemrgAppDevelopers/CemrgApp/wiki/Reporting-bugs)
-       - [Advanced Users' Tools](https://github.com/CemrgAppDevelopers/CemrgApp/wiki/Cemrg-Advanced-Tools)
+  - [Reporting bugs](https://github.com/CemrgAppDevelopers/CemrgApp/wiki/Reporting-bugs)
+  - [Advanced Users' Tools](https://github.com/CemrgAppDevelopers/CemrgApp/wiki/Cemrg-Advanced-Tools)
 + About 
-	- [Version 1.0](https://github.com/CemrgAppDevelopers/CemrgApp/wiki/CemrgApp-Version-1.0)
-	- [Version 2.0](https://github.com/CemrgAppDevelopers/CemrgApp/wiki/CemrgApp-Version-2.0)
+  - [Version 1.0](https://github.com/CemrgAppDevelopers/CemrgApp/wiki/CemrgApp-Version-1.0)
+  - [Version 2.0](https://github.com/CemrgAppDevelopers/CemrgApp/wiki/CemrgApp-Version-2.0)
