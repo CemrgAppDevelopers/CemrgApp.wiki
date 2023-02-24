@@ -12,7 +12,7 @@
 	- [Troubleshooting](https://github.com/CemrgAppDevelopers/CemrgApp/wiki/Troubleshooting)
 + For anyone
 	- [Reporting bugs](https://github.com/CemrgAppDevelopers/CemrgApp/wiki/Reporting-bugs)
-        - [Advanced Users' Tools](https://github.com/CemrgAppDevelopers/CemrgApp/wiki/Cemrg-Advanced-Tools)
+       - [Advanced Users' Tools](https://github.com/CemrgAppDevelopers/CemrgApp/wiki/Cemrg-Advanced-Tools)
 + About 
 	- [Version 1.0](https://github.com/CemrgAppDevelopers/CemrgApp/wiki/CemrgApp-Version-1.0)
 	- [Version 2.0](https://github.com/CemrgAppDevelopers/CemrgApp/wiki/CemrgApp-Version-2.0)
