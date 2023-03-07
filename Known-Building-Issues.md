@@ -31,4 +31,17 @@ file(WRITE "${CMAKE_CURRENT_BINARY_DIR}/DartConfiguration.tcl" ${EIGEN_DART_CONF
 configure_file(${CMAKE_CURRENT_SOURCE_DIR}/CTestCustom.cmake.in ${CMAKE_BINARY_DIR}/CTestCustom.cmake)
 ```
 
+# DCMTK issue `ofstd_tests` 
 
+Make sure you have the following installed: 
+``` 
+apt-get install libxss1
+apt install libnspr4
+apt install libnss3
+```
+
+Also, check the `DCMTK-Build` folder on cmake. Make sure the following variables are properly set: 
+
++ `DCMTK_ENABLE_CHARSET_CONVERSION=stdlibc (iconv)`
+
++ `DCMTK_WITH_ICU=OFF`
