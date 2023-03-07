@@ -26,3 +26,18 @@ We recommend building a complete version of MITK by setting MITK_BUILD_CONFIGURA
 ```
 brew install openlibm
 ```
+
+## Ubuntu compilation tips 
+
+* DCMTK issue `ofstd_tests` : make sure you have the following installed: 
+``` 
+apt-get install libxss1
+apt install libnspr4
+apt install libnss3
+```
+
+Also, check the `DCMTK-Build` folder on cmake. Make sure the following variables are properly set: 
+
++ `DCMTK_ENABLE_CHARSET_CONVERSION=stdlibc (iconv)`
+
++ `DCMTK_WITH_ICU=OFF`
