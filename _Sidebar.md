@@ -10,6 +10,7 @@
   - [Linux execution tips](https://github.com/CemrgAppDevelopers/CemrgApp/wiki/Linux-Execution-Tips)
   - [macOS tips](https://github.com/CemrgAppDevelopers/CemrgApp/wiki/macOS-Execution-and-Security-Tips)
   - [Troubleshooting](https://github.com/CemrgAppDevelopers/CemrgApp/wiki/Troubleshooting)
+  - [DICOM workaround on v2.X](https://github.com/OpenHeartDevelopers/CemrgApp/wiki/Workaround-for-DICOM-dictionary-problem-(CemrgApp-v2.X-on-macOS))
 + For anyone
   - [Reporting bugs](https://github.com/CemrgAppDevelopers/CemrgApp/wiki/Reporting-bugs)
   - [Issue Template](https://github.com/OpenHeartDevelopers/CemrgApp/wiki/ISSUE_TEMPLATE.md)
