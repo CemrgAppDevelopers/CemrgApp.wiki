@@ -45,3 +45,21 @@ Also, check the `DCMTK-Build` folder on cmake. Make sure the following variables
 + `DCMTK_ENABLE_CHARSET_CONVERSION=stdlibc (iconv)`
 
 + `DCMTK_WITH_ICU=OFF`
+
+### wchar.h not found
+This problem occurs when compiling CppMicroServices, normally in macOS:
+```
+[  4%] Linking resources zip file for CppMicroServices
+In file included from /Users/jsolislemus/dev/src/mitk2018.04.2/Modules/CppMicroServices/cmake/usCMakeResourceDependencies.cpp:22:
+In file included from /Library/Developer/CommandLineTools/usr/bin/../include/c++/v1/iostream:38:
+In file included from /Library/Developer/CommandLineTools/usr/bin/../include/c++/v1/ios:215:
+In file included from /Library/Developer/CommandLineTools/usr/bin/../include/c++/v1/iosfwd:96:
+/Library/Developer/CommandLineTools/usr/bin/../include/c++/v1/wchar.h:119:15: fatal error: 'wchar.h' file not found
+```
+To solve it open an editor, we recommend **Atom** as it allows to **Replace** in multiple files, go to the `/path/to/mitk/MITK-build/Modules` directory and search for all instances of `-o stub.o`, and replace for 
+
+```
+-o stub.o -isysroot /Library/Developer/CommandLineTools/SDKs/MacOSX10.15.sdk
+```
+
+then navigate to the `/path/to/mitk/MITK-build/`and run `make`. It is important form this step to do it here.
