@@ -46,7 +46,7 @@ Also, check the `DCMTK-Build` folder on cmake. Make sure the following variables
 
 + `DCMTK_WITH_ICU=OFF`
 
-### wchar.h not found
+# wchar.h not found
 This problem occurs when compiling CppMicroServices, normally in macOS:
 ```
 [  4%] Linking resources zip file for CppMicroServices
