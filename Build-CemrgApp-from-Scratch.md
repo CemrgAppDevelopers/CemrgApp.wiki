@@ -106,6 +106,9 @@ mkdir -p $CEMRG_BUILD
 ```
 
 ### Modifications to MITK source code
+
+> Important! We made a repository to help with these small modifications. Check it out [here](https://github.com/OpenHeartDevelopers/code_patches/tree/main/v2018.04.2)
+
 We need to deactivate the creation of MITK's own MitkWorkspace app. 
 This is done in `$MITK_SOURCE/Applications/AppList.cmake`. Make sure 
 both variables are set to `OFF`, as shown: 
