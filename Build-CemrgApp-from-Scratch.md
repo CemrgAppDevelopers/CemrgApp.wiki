@@ -2,7 +2,7 @@
 This guide assumes you're only building, so you'll be cloning from the 
 main CemrgApp repository. 
 If you are contributing something, please follow the instructions laid out 
-in the [corresponging wiki](https://github.com/CemrgAppDevelopers/CemrgApp/wiki/Contribute-to-CemrgApp),
+in the [corresponging wiki](https://github.com/OpenHeartDevelopers/CemrgApp/wiki/Contribute-to-CemrgApp),
 which teaches you to fork CemrgApp to your account and guide you to 
 branch off from `development`.
 
@@ -97,7 +97,7 @@ git clone --branch v2018.04.2 https://phabricator.mitk.org/source/mitk.git mitk
 Next, clone CemrgApp
 ```bash
 cd /path/to/source_folders
-https://github.com/CemrgAppDevelopers/CemrgApp.git
+https://github.com/OpenHeartDevelopers/CemrgApp.git
 ```
 
 Create the build directory:
@@ -173,7 +173,7 @@ make -j4
 **Be patient!** The build takes a long time, especially the first time.
 
 
-> If you run into problems, consider checking the [**Known Issues**](https://github.com/CemrgAppDevelopers/CemrgApp/wiki/Known-Building-Issues) page. 
+> If you run into problems, consider checking the [**Known Issues**](https://github.com/OpenHeartDevelopers/CemrgApp/wiki/Known-Building-Issues) page. 
 
 
 ## Appendix. CMake configuration in Windows
