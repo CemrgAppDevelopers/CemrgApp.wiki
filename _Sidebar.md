@@ -6,6 +6,7 @@
   - [Configure Docker with CemrgApp](https://github.com/CemrgAppDevelopers/CemrgApp/wiki/Configure-Docker-with-CemrgApp)
   - [Build CemrgApp](https://github.com/CemrgAppDevelopers/CemrgApp/wiki/Build-CemrgApp-from-Scratch)
     - [Compilation tips](https://github.com/CemrgAppDevelopers/CemrgApp/wiki/Compilation-Tips)
+    - [Known Issues](https://github.com/CemrgAppDevelopers/CemrgApp/wiki/Known-Issues)
 + For users
   - [Linux execution tips](https://github.com/CemrgAppDevelopers/CemrgApp/wiki/Linux-Execution-Tips)
   - [macOS tips](https://github.com/CemrgAppDevelopers/CemrgApp/wiki/macOS-Execution-and-Security-Tips)
