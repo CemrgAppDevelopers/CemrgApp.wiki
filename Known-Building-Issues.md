@@ -46,7 +46,9 @@ Also, check the `DCMTK-Build` folder on cmake. Make sure the following variables
 
 + `DCMTK_WITH_ICU=OFF`
 
-# wchar.h not found
+# macOS compilation tips and troubleshooting
+
+## wchar.h not found
 This problem occurs when compiling CppMicroServices, normally in macOS:
 ```
 [  4%] Linking resources zip file for CppMicroServices
@@ -56,32 +58,16 @@ In file included from /Library/Developer/CommandLineTools/usr/bin/../include/c++
 In file included from /Library/Developer/CommandLineTools/usr/bin/../include/c++/v1/iosfwd:96:
 /Library/Developer/CommandLineTools/usr/bin/../include/c++/v1/wchar.h:119:15: fatal error: 'wchar.h' file not found
 ```
-
-## macOS compilation tips and troubleshooting
-
-+ **libm not found.** Get `openlibm` from homebrew.
-```
-brew install openlibm
-```
-
-## Ubuntu compilation tips 
-
-* DCMTK issue `ofstd_tests` : make sure you have the following installed: 
-``` 
-apt-get install libxss1
-apt install libnspr4
-apt install libnss3
-```
-
-Also, check the `DCMTK-Build` folder on cmake. Make sure the following variables are properly set: 
-
-+ `DCMTK_ENABLE_CHARSET_CONVERSION=stdlibc (iconv)`
-
-+ `DCMTK_WITH_ICU=OFF`
-To solve it open an editor, we recommend **Atom** as it allows to **Replace** in multiple files, go to the `/path/to/mitk/MITK-build/Modules` directory and search for all instances of `-o stub.o`, and replace for 
+**Solution** Open an editor, we recommend **VSCode** as it allows to **Replace** in multiple files, go to the `$CEMRG_BUILD/MITK-build/Modules` directory and search for all instances of `-o stub.o`, and replace for 
 
 ```
 -o stub.o -isysroot /Library/Developer/CommandLineTools/SDKs/MacOSX10.15.sdk
 ```
 
-then navigate to the `/path/to/mitk/MITK-build/`and run `make`. It is important form this step to do it here.
+then navigate to the `$CEMRG_BUILD/MITK-build/`and run `make`. It is important form this step to do it here.
+
+## limb not found
+Get `openlibm` from homebrew.
+```
+brew install openlibm
+```
