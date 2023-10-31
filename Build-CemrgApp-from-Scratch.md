@@ -30,7 +30,7 @@ For linux you can try
 wget https://download.qt.io/archive/qt/5.12/5.12.10/qt-opensource-linux-x64-5.12.10.run
 ```
 
-#### Linux (Ubuntu 18.04 and greater)
+#### Linux (Ubuntu 18.04)
 Do a `sudo apt update` before starting. 
 
 **Git:** `sudo apt install git-core` 
