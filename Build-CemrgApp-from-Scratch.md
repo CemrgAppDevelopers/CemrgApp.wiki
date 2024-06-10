@@ -17,7 +17,7 @@ branch off from `development`.
 
 In all cases, Git, CMake, and Qt are required. 
 Installation changes depending on the operating system. 
-Below brief instructions for Ubuntu (and maybe other debian distros) 
+Below are brief instructions for Ubuntu (and maybe other debian distros) 
 and macOS. 
 
 #### Linux (Ubuntu 18.04)
@@ -112,7 +112,7 @@ Move into the build directory, `cd $CEMRG_BUILD`, then do one of the following:
 
 **Linux**
 ```bash
-ccmake -DCMAKE_PREFIX_PATH=$QT/5.12.10/gcc_64 $MITK_SOURCE
+ccmake -DCMAKE_PREFIX_PATH=$QT/5.15.13/gcc_64 $MITK_SOURCE
 ```
 
 **macOS**
@@ -131,15 +131,14 @@ Modify the following:
 | `CMAKE_BUILD_TYPE` | `Release` | all |
 | `MITK_EXTENSION_DIRS` | `/path/to/work_dir/cemrgapp/CemrgApp` | all | 
 | `MITK_BUILD_ALL_PLUGINS` | `ON` | all |
-| `CMAKE_CXX_FLAGS` | `-isysroot /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk` | macOS |
-| `CMAKE_C_FLAGS` | `-isysroot /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk` | macOS |
-
+| `CMAKE_CXX_FLAGS` | `-isysroot /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk -I/usr/local/opt/libomp/include` | macOS |
+| `CMAKE_C_FLAGS` | `-isysroot /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk -I/usr/local/opt/libomp/include` | macOS |
 
 Press <kbd>C</kbd> again to configure, then <kbd>G</kbd> to generate the project.
 
 Build CemrgApp by moving to the build directory and run `make`, 
 use the `-j<n>` flag where `<n>` is the number of processors to 
-build the application with: 
+build the application with, e.g.: 
 
 ```bash
 cd $CEMRG_BUILD
