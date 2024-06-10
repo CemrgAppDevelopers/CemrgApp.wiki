@@ -20,7 +20,7 @@ Installation changes depending on the operating system.
 Below are brief instructions for Ubuntu (and maybe other debian distros) 
 and macOS. 
 
-#### Linux (Ubuntu 18.04)
+### Linux (Ubuntu 18.04)
 Do a `sudo apt update` before starting. 
 
 **CMake > 3.22:** Download an appropriate version from 
@@ -51,7 +51,7 @@ sudo apt install doxygen -y
 # sudo apt install libqt5widgets5 
 ```
 
-#### macOS
+### macOS
 
 (Note: Build instructions have been tested on Intel-based Macs.
 There are known issues compiling some dependencies of CemrgApp
@@ -117,22 +117,21 @@ ccmake -DCMAKE_PREFIX_PATH=$QT/5.15.13/gcc_64 $MITK_SOURCE
 
 **macOS**
 ```bash
-ccmake -DCMAKE_PREFIX_PATH=$QT $MITK_SOURCE
+ccmake -DCMAKE_PREFIX_PATH=$QT -DCMAKE_CXX_FLAGS="-isysroot /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk -I$OpenMP_ROOT/include" -DCMAKE_C_FLAGS="-isysroot /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk -I$OpenMP_ROOT/include" $MITK_SOURCE
 ```
+
 ### Setting CMake variables
 
 Press <kbd>C</kbd> to configure, then <kbd>E</kbd> when indicated. 
 Press <kbd>T</kbd> to toggle `ON` the advanced configuration variables.
 Modify the following: 
 
-| Variable | Value | Operating system |
-| -------- | -------- | -------- |  
-| `BUILD_TESTING` | `OFF` | all |
-| `CMAKE_BUILD_TYPE` | `Release` | all |
-| `MITK_EXTENSION_DIRS` | `/path/to/work_dir/cemrgapp/CemrgApp` | all | 
-| `MITK_BUILD_ALL_PLUGINS` | `ON` | all |
-| `CMAKE_CXX_FLAGS` | `-isysroot /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk -I/usr/local/opt/libomp/include` | macOS |
-| `CMAKE_C_FLAGS` | `-isysroot /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk -I/usr/local/opt/libomp/include` | macOS |
+| Variable | Value |
+| -------- | -------- |
+| `BUILD_TESTING` | `OFF` |
+| `CMAKE_BUILD_TYPE` | `Release` |
+| `MITK_EXTENSION_DIRS` | `/path/to/work_dir/cemrgapp/CemrgApp` |
+| `MITK_BUILD_ALL_PLUGINS` | `ON` |
 
 Press <kbd>C</kbd> again to configure, then <kbd>G</kbd> to generate the project.
 
