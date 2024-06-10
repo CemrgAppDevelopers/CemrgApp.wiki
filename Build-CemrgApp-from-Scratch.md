@@ -2,7 +2,7 @@
 This guide assumes you're only building, so you'll be cloning from the 
 main CemrgApp repository. 
 If you are contributing something, please follow the instructions laid out 
-in the [corresponging wiki](https://github.com/OpenHeartDevelopers/CemrgApp/wiki/Contribute-to-CemrgApp),
+in the [corresponding wiki](https://github.com/OpenHeartDevelopers/CemrgApp/wiki/Contribute-to-CemrgApp),
 which teaches you to fork CemrgApp to your account and guide you to 
 branch off from `development`.
 
@@ -15,23 +15,22 @@ branch off from `development`.
 
 ## Preliminaries 
 
-In all cases, Git, CMake, and Git are required. 
+In all cases, Git, CMake, and Qt are required. 
 Installation changes depending on the operating system. 
-Below brief instructions for ubuntu (and maybe other debian distros) 
+Below brief instructions for Ubuntu (and maybe other debian distros) 
 and macOS. 
+
+#### Linux (Ubuntu 18.04)
+Do a `sudo apt update` before starting. 
 
 **CMake > 3.22:** Download an appropriate version from 
 [this website](https://cmake.org/download/). 
 
-**Qt:** You need [version](https://download.qt.io/archive/qt/5.12/5.12.10/) `5.12.10`.
-
-For linux you can try 
+**Qt:** You need [version](https://download.qt.io/archive/qt/5.15/) `5.15.x`.
+Install it (manually or via a package manager), then set
 ```bash
-wget https://download.qt.io/archive/qt/5.12/5.12.10/qt-opensource-linux-x64-5.12.10.run
+$QT=/path/to/Qt
 ```
-
-#### Linux (Ubuntu 18.04)
-Do a `sudo apt update` before starting. 
 
 **Git:** `sudo apt install git-core` 
 
@@ -52,17 +51,26 @@ sudo apt install doxygen -y
 # sudo apt install libqt5widgets5 
 ```
 
-#### macOS (intel chips)
+#### macOS
+
+(Note: Build instructions have been tested on Intel-based Macs.
+There are known issues compiling some dependencies of CemrgApp
+on Apple Silicon-based Macs.)
+
 You need to install the command line tools `sudo xcode-select --install`. 
 Use [homebrew](https://brew.sh) as your package manager. 
 
-**Git:** `brew install git` 
+First, install current versions of git, cmake (v3.23 or newer) and Qt (v5.15.x)
+```bash
+brew install git cmake qt@5
+export QT=$(brew --prefix)/opt/qt@5/
+```
 
-You also need other libraries: 
+You also need to install other libraries:
 
 ```bash
-brew install openlibm
-brew install gmp
+brew install openlibm gmp libomp
+export OpenMP_ROOT=$(brew --prefix)/opt/libomp
 # brew link gmp # use this if it does not work
 ```
 
@@ -74,55 +82,20 @@ brew install gmp
 We build CemrgApp as an _extension_ of MITK, keeping only the core 
 modules and user interface bases, dispensing with everything else. 
 
-Before starting, assume the following: 
-```bash=
-$QT=/path/to/Qt
-$MITK_SOURCE = /path/to/source_folders/mitk
-$CEMRG_SOURCE = /path/to/source_folders/cemrgapp
-$CEMRG_BUILD = /path/to/cemrgapp/build/folder
-```
-
-Currently, CemrgApp is built on top of MITK v2018.04.2. 
+Currently, CemrgApp is built on top of MITK v2022.10. 
 Clone it with the following command: 
 
 ```bash
-cd /path/to/source_folders
-# the next command will download the file to the $MITK_SOURCE folder
-git clone --branch v2018.04.2 https://phabricator.mitk.org/source/mitk.git mitk
-```
-
-> We are currently upgrading building CemrgApp on top of MITK v2021.10, the 
-> instructions would not change, only the branch flag in the previous command.
-
-Next, clone CemrgApp
-```bash
-cd /path/to/source_folders
-https://github.com/OpenHeartDevelopers/CemrgApp.git
-```
-
-Create the build directory:
-```bash
-mkdir -p $CEMRG_BUILD
-```
-
-### Modifications to MITK source code
-
-> Important! We made a repository to help with these small modifications. Check it out [here](https://github.com/OpenHeartDevelopers/code_patches/tree/main/v2018.04.2)
-
-We need to deactivate the creation of MITK's own MitkWorkspace app. 
-This is done in `$MITK_SOURCE/Applications/AppList.cmake`. Make sure 
-both variables are set to `OFF`, as shown: 
-
-```cmake
-option(MITK_BUILD_APP_Workbench "Build the MITK Workbench executable" OFF)
-option(MITK_BUILD_APP_FlowBench "Build the MITK FlowBench executable" OFF)
-```
-
-Next, turn testing `OFF` in the `$MITK_SOURCE/CMakeExternals/Eigen.cmake`, 
-by setting the line: 
-
-```cmake
--DBUILD_TESTING:BOOL=OFF
+cd /path/to/work_dir
+# Download mitk and CemrgApp
+git clone --branch v2022.10 https://phabricator.mitk.org/source/mitk.git mitk
+git clone --branch development https://github.com/OpenHeartDevelopers/CemrgApp.git cemrgapp
+# Create build directory
+mkdir build
+# Set environment variables
+export MITK_SOURCE=$PWD/mitk
+export CEMRG_SOURCE=$PWD/cemrgapp
+export CEMRG_BUILD=$PWD/build
 ```
 
 <a name="configuration"/>
@@ -144,7 +117,7 @@ ccmake -DCMAKE_PREFIX_PATH=$QT/5.12.10/gcc_64 $MITK_SOURCE
 
 **macOS**
 ```bash
-ccmake -DCMAKE_PREFIX_PATH=$QT/5.12.10/clang_64 $MITK_SOURCE
+ccmake -DCMAKE_PREFIX_PATH=$QT $MITK_SOURCE
 ```
 ### Setting CMake variables
 
@@ -156,7 +129,7 @@ Modify the following:
 | -------- | -------- | -------- |  
 | `BUILD_TESTING` | `OFF` | all |
 | `CMAKE_BUILD_TYPE` | `Release` | all |
-| `MITK_EXTENSION_DIRS` | `/path/to/source_folders/cemrgapp` | all | 
+| `MITK_EXTENSION_DIRS` | `/path/to/work_dir/cemrgapp/CemrgApp` | all | 
 | `MITK_BUILD_ALL_PLUGINS` | `ON` | all |
 | `CMAKE_CXX_FLAGS` | `-isysroot /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk` | macOS |
 | `CMAKE_C_FLAGS` | `-isysroot /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk` | macOS |
@@ -182,6 +155,3 @@ make -j4
 ## Appendix. CMake configuration in Windows
 In the CMake UI, add a new variable by pressing the _plus_ button (+) 
 and setting the `CMAKE_PREFIX_PATH` to `$QT/5.12.10/msvc_17`. 
-
-
-
