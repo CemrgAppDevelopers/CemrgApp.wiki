@@ -84,7 +84,7 @@ Download the code and prepare for the build process with the following commands:
 cd /path/to/work_dir
  
 # Download MITK and CemrgApp
-git clone --branch v2022.10 --depth 1 https://phabricator.mitk.org/source/mitk.git mitk
+git clone --branch v2022.10 --depth 1 https://github.com/MITK/MITK.git mitk
 git clone --branch development https://github.com/OpenHeartDevelopers/CemrgApp.git cemrgapp
  
 # Create build directory
